@@ -22,4 +22,4 @@ webkit-theme=lightdm-webkit-chromium
 ```
 Save and exit.
 
-You're done!  You can now [customize it to your liking!]()
+You're done!  You can now [customize it to your liking!](https://github.com/legostax/lightdm-webkit-chromium/wiki/Configuration)
