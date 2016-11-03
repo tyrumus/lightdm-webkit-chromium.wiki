@@ -1,0 +1,3 @@
+There's not much to configure for this theme, as you wouldn't install it unless you wanted your login manager to look like Chromium OS in the first place.  When the page loads, it dynamically creates login cards for each user.  Also, the session menu dynamically creates session entries based on what is installed on the computer.
+
+However, you can customize the background and default user picture.  All you have to do is replace the `wallpaper.jpg` and `profile.png` with your own images.  If you followed the [Installation guide](), then these files should be in `/usr/share/lightdm-webkit/themes/lightdm-webkit-chromium/assets/`
